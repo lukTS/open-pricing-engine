@@ -1,0 +1,22 @@
+{
+  "name": "open-pricing-engine-api",
+  "version": "0.5.1",
+  "private": true,
+  "type": "module",
+  "description": "REST API for open-pricing-engine",
+  "scripts": {
+    "build": "tsc -b",
+    "test": "vitest run",
+    "start": "node dist/server.js"
+  },
+  "author": "lukTS",
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^5.12.8",
+    "open-pricing-engine": "workspace:*",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7"
+  }
+}
